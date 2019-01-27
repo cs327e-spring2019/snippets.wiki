@@ -18,7 +18,7 @@
 8. Next, retrieve a coupon code [here](https://google.secure.force.com/GCPEDU?cid=WqT9siRYluDcL81fbfl0b7faOKJK9Sg%2Bg8RdUSgHkwqvy%2FhHO0az9vymFdO4DUve).
 9. After requesting the coupon, you will receive an email to verify your info and after verification you will receive the coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate the coupon. 
 
-**BEFORE WE GO AHEAD, CHECK AGAIN THAT YOU ARE LOGGED INTO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT TO RETRIEVE THE COUPON CODE.**
+**BEFORE WE GO AHEAD, CHECK AGAIN THAT YOU ARE LOGGED INTO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT TO ACTIVATE THE COUPON CODE.**
 
 **THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY TO RETRIEVE THE COUPON CODE BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS ABOUT THIS.**
 
