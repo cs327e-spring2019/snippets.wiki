@@ -15,8 +15,14 @@
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/three%20dots.PNG)
 
 7. Under **Settings**, you will be able to change the Project Name. Once you have changed the Project Name, click **Save**.
-8. Next, retrieve a coupon code [here](https://google.secure.force.com/GCPEDU/?cid=5ot06s0imL33AbB%2BF%2BrIEPRMv6fNlrKdzQIUoVLmeZbh%2Fs0LUI067KWhwOVMQvaz/).
-9. After requesting the coupon, you will receive an email to verify your info and after verification you will receive the coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate the coupon.  Copy and paste the coupon code in the form and click **Accept and Continue**. This will activate the coupon and a billing account named **CS327E - Elements of Databases** will be created. 
+8. Next, retrieve a coupon code [here](https://google.secure.force.com/GCPEDU?cid=WqT9siRYluDcL81fbfl0b7faOKJK9Sg%2Bg8RdUSgHkwqvy%2FhHO0az9vymFdO4DUve).
+9. After requesting the coupon, you will receive an email to verify your info and after verification you will receive the coupon code. **Make sure you are logged in with your gmail account (not utexas account)** and click [here](https://console.cloud.google.com/education) to activate the coupon. 
+
+**BEFORE WE GO AHEAD, CHECK AGAIN THAT YOU ARE LOGGED INTO YOUR GMAIL ACCOUNT AND NOT THE UTEXAS.EDU ACCOUNT TO RETRIEVE THE COUPON CODE.**
+
+**THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY TO RETRIEVE THE COUPON CODE BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS ABOUT THIS.**
+
+Copy and paste the coupon code in the form and click **Accept and Continue**. This will activate the coupon and a billing account named **CS327E - Elements of Databases January 2019** will be created. 
 10. Next, click on the burger menu on the top left in the navigating bar and select **IAM & admin** and navigate to the **IAM** menu.
 11. Click on **Add** to add the instructor account as an editor to your project.
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20CS327E.PNG)
