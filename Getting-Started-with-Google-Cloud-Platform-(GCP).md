@@ -23,18 +23,29 @@
 **THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY TO RETRIEVE THE COUPON CODE BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS ABOUT THIS.**
 
 Copy and paste the coupon code in the form and click **Accept and Continue**. This will activate the coupon and a billing account named **CS327E - Elements of Databases January 2019** will be created.
+
 10. Now, let us connect our project to **CS327E - Elements of Databases January 2019** billing account. Click on **Billing** in the main menu.
+
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Billing.PNG)
+
 11. Next, click on **My projects**.
+
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_project.PNG)
+
 12. Click on the three dots beside your newly created project.
 13. Click on **Change billing account** from the menu.
+
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/change_billing.PNG)
+
 14. In the dialog box, select **CS327E - Elements of Databases January 2019** from the dropdown and click on **SET ACCOUNT**.
+
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_billing.PNG)
+
 15. Next, click on the burger menu on the top left in the navigating bar and select **IAM & admin** and navigate to the **IAM** menu.
 16. Click on **Add** to add the instructor account as an editor to your project.
+
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20CS327E.PNG)
+
 17. Paste **cs327e.fall2018@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Editor** role to this email ID.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20role.PNG)
