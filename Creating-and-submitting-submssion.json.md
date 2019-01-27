@@ -2,7 +2,7 @@
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/num_commits.PNG)
 
-2. You will be taken to a page that displays all the commits made to the repository. Look for the latest commit, which is the one displayed right at the top and click on the copy button. This will copy your commit ID to the clipboard. 
+2. You will be taken to a page that displays all the commits made to the repository. Look for the latest commit, which is the one displayed right at the top and click on the copy button. This will copy your commit ID to the clipboard. **Please make sure to click on the copy button shown below instead of copying the characters from the text box beside it. The text box beside the copy button just contains the first few characters of the commit ID and not the whole commit ID.**
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/copy_commitID.PNG)
 
