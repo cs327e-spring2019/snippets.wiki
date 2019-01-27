@@ -28,15 +28,15 @@ Copy and paste the coupon code in the form and click **Accept and Continue**. Th
 11. Next, click on **My projects**.
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_project.PNG)
 12. Click on the three dots beside your newly created project.
-14. Click on **Change billing account** from the menu.
+13. Click on **Change billing account** from the menu.
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/change_billing.PNG)
-15. In the dialog box, select **CS327E - Elements of Databases January 2019** from the dropdown and click on **SET ACCOUNT**.
+14. In the dialog box, select **CS327E - Elements of Databases January 2019** from the dropdown and click on **SET ACCOUNT**.
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_billing.PNG)
-10. Next, click on the burger menu on the top left in the navigating bar and select **IAM & admin** and navigate to the **IAM** menu.
-11. Click on **Add** to add the instructor account as an editor to your project.
+15. Next, click on the burger menu on the top left in the navigating bar and select **IAM & admin** and navigate to the **IAM** menu.
+16. Click on **Add** to add the instructor account as an editor to your project.
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20CS327E.PNG)
-12. Paste **cs327e.fall2018@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Editor** role to this email ID.
+17. Paste **cs327e.fall2018@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Editor** role to this email ID.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20role.PNG)
 
-13. This will give the instructors access to your project for grading purposes.
+17. This will give the instructors access to your project for grading purposes.
