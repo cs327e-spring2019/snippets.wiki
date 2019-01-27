@@ -8,7 +8,7 @@
 
 3. Navigate to the Dashboard of your project on GCP and copy your project ID.
 
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/project_id.PNG)
+![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/project_id.png)
 
 3. Next create a file named submission.json and input the following in it:
 ```
