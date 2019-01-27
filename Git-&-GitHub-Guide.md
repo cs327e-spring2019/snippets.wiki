@@ -2,7 +2,7 @@ Please make sure you have git installed on your MAC or PC before using this guid
 
 **Important: In this class, the use of `[...]` in the guides or milestones means that it is a user input. This means that you will need to replace `[...]` with the appropriate information mentioned in the bracket. While replacing the `[...]`, please do not use the brackets. \
 For example: \
-I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]**.
+I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]**.**
 
 ## Cloning a GitHub Repository
 1. To clone a repository from GitHub, navigate to the main page of the repository on GitHub and click on **Clone or download**.
