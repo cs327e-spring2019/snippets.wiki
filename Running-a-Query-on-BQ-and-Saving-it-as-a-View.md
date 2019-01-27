@@ -3,7 +3,7 @@
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/run_query_1.PNG)
 
-3. Once the query window opens, type in your query and run it to see if you get the desired results.
+3. Once the query window opens, type in your query and run it to see if you get the desired results. Make sure your query is written in **Standard SQL** and not **Legacy SQL**. Also, before running the query, click on **Show Options** and uncheck **Use Legacy SQL**.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/run_query_2.PNG)
 
