@@ -26,20 +26,20 @@ Copy and paste the coupon code in the form and click **Accept and Continue**. Th
 
 10. Now, let us connect our project to **CS327E - Elements of Databases January 2019** billing account. Click on **Billing** in the main menu.
 
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Billing.PNG)
+![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Billing.png)
 
 11. Next, click on **My projects**.
 
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_project.PNG)
+![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_project.png)
 
 12. Click on the three dots beside your newly created project.
 13. Click on **Change billing account** from the menu.
 
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/change_billing.PNG)
+![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/change_billing.png)
 
 14. In the dialog box, select **CS327E - Elements of Databases January 2019** from the dropdown and click on **SET ACCOUNT**.
 
-![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_billing.PNG)
+![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/select_billing.png)
 
 15. Next, click on the burger menu on the top left in the navigating bar and select **IAM & admin** and navigate to the **IAM** menu.
 16. Click on **Add** to add the instructor account as an editor to your project.
