@@ -34,7 +34,7 @@ For example:\
 &nbsp;&nbsp;`Prithvi Chowhan`\
 &nbsp;&nbsp;`chowhan@utexas.edu`\
 **Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your details.**
-**To insert a line break, use '\' at the end of the line. Markdown does not automatically recognize line breaks through the **Enter** & **Return** keys.** 
+**To insert a line break, use `\` at the end of the line. Markdown does not automatically recognize line breaks through the **Enter** & **Return** keys.** 
 
 3. Once you have input all your details, click on **Commit New File** at the bottom of the page.
 
