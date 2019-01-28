@@ -19,3 +19,13 @@ Secondary datasets must have the following criteria:
 4. The data contained in the secondary dataset must be within the same time period as that of the primary dataset.
 5. On average, each file in the dataset must contain 7000< rows.
 6. On average, each file in the dataset must contain 5< attributes.
+
+Examples of good datasets:
+1. Drugs, Adverse Effects and Recalls dataset: 
+* FDA Adverse Effects 2016: https://public.enigma.com/datasets/curated-fda-adverse-events-2016/d6bad17f-ee0b-4f3d-9fa0-bb85cd7e68c0
+* Drug Indications Database (DID): https://data.world/basilhayek/drug-indications-database
+* FDA 2016 Recalls: http://wayback.archive-it.org/7993/20180125012702/https://www.fda.gov/Safety/Recalls/ArchiveRecalls/2016/default.htm
+
+2. News Articles dataset:
+* News Articles from various sources from 2016 to 1st Quarter of 2017: https://www.kaggle.com/snapcrack/all-the-news#articles3.csv
+* News Articles and comments (about the specific article) from New York Times from various months from 2017 to 2018: https://www.kaggle.com/snapcrack/all-the-news#articles3.csv
