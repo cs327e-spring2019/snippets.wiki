@@ -1,0 +1,21 @@
+For the purposes of this class, you are going to work on a primary dataset (**dataset1**) and other secondary datasets (**dataset2, dataset3, etc**).
+
+**dataset1** must be chosen with the following criteria:
+1. The dataset must contain multiple related files. For example, if choose to analyse a company then the files in the dataset could be about the company's tax returns, financial documents, stock price, product recalls, sales, etc. Please make sure that the attributes in each file is not the same as every other file. Try to keep your dataset diverse. The dataset must contain at least 3 files.
+2. On average, each file in the dataset must contain 10000< rows. 
+3. On average, each file in the dataset must contain 5< attributes.
+4. Sometimes, the attribute names appear to be technical jargon. If you choose a dataset where the data that an attribute contains is not obvious then please make sure you find an explanation of what that attribute indicates. This will help you to analyse your data better.
+5. Sometimes the data contained in an attribute is not in a format accepted by BigQuery. For example, the date format in the dataset may not be compatible with the date format in BigQuery. In this case, do not try to edit the dataset as the formatting of the data will be done later in class using Dataflow and Apache Beam.
+6. Do not try to manipulate data in Excel as may lead you down to a slippery slope towards tedious work. Large  scale standardization of data can be done using SQL and Apache Beam, which will be covered in the class.
+7. While choosing a dataset, please keep in mind some questions that you would like to explore with your chosen data. As the milestones build up on each other, it will be helpful for you to explore those questions using the queries and pipelines assigned for you to work on in the milestones. For example: If you have chosen a particular company's dataset as mentioned previously, some sample questions could be "How did the sales of the company get affected after a new product launch?", "Is there any correlation between the company's stock price and its product recalls? If yes, till what extent?", etc.
+8. While choosing your primary dataset, please keep in mind that you will be required to choose other secondary dataset(s) that in some way is connected to dataset1. It is a good idea for you to start thinking about what other kinds of data could play along well with your primary dataset. For example, an idea for the secondary dataset for the running example ff the company would be stock prices of competitor companies in the same industry as your chosen company.
+9. Please make sure that all data in the primary dataset is from the same or overlapping time periods.
+10. **MOST IMPORTANT: Choose a dataset that you would like working with. This would make things much more smooth and easy for you!**
+
+Secondary datasets must have the following criteria:
+1. The files in the dataset must contain data that could be joined with the data in dataset1 to form meaningful insights.
+2. The secondary datasets must contain attribute(s) on which a join can be performed with dataset1. For example: If I wish to join Company A's stock price data along with the stock prices of its competitors, I would use date as the join key. Do not worry if the join key is not in the same format. Dataflow would be used to standardize the data.
+3. The secondary dataset may have files with the same attributes but the data contained in each file should be significantly different. For example, the secondary dataset in our running example may contain the stock price data of one rival company over different years or stock price data of multiple competitor companies over the same time period.
+4. The data contained in the secondary dataset must be within the same time period as that of the primary dataset.
+5. On average, each file in the dataset must contain 7000< rows.
+6. On average, each file in the dataset must contain 5< attributes.
