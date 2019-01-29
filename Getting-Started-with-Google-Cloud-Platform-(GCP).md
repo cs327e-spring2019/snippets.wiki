@@ -46,7 +46,7 @@ Copy and paste the coupon code in the form and click **Accept and Continue**. Th
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20CS327E.PNG)
 
-17. Paste **cs327e.spring2019@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Editor** role to this email ID.
+17. Paste **cs327e.spring2019@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Owner** role to this email ID.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add%20role.PNG)
 
