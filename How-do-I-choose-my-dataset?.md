@@ -1,7 +1,7 @@
 For the purposes of this class, you are going to work on a primary dataset (**dataset1**) and other secondary datasets (**dataset2, dataset3, etc**).
 
 **dataset1** must be chosen with the following criteria:
-1. The dataset must contain multiple related files. For example, if you choose to analyse a company then the files in the dataset could be about the company's tax returns, financial documents, stock price, product recalls, sales, etc. Please make sure that the attributes in each file is not the same as every other file. Try to keep your dataset diverse. The dataset must contain at least 3 files.
+1. The dataset must contain multiple related files. For example, if you choose to analyse a company then the files in the dataset could be about the company's tax returns, financial documents, stock price, product recalls, sales, etc. Try to keep your dataset diverse. The dataset must contain at least 3 files.
 2. On average, each file in the dataset must contain 10000< rows. 
 3. On average, each file in the dataset must contain 5< attributes.
 4. Sometimes, the attribute names appear to be technical jargon. If you choose a dataset where the data that an attribute contains is not obvious then please make sure you find an explanation of what that attribute indicates. This will help you to analyse your data better.
