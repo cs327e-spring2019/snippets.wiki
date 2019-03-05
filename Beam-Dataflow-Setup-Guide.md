@@ -23,7 +23,7 @@ This guide is for installing and configuring Apache Beam and Dataflow.
    name. <br/>
    - the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
 
-**4. Click on the GCP navigation menu on the left, and select Compute Engine.
+**4. Click on the GCP navigation menu on the left, and select Compute Engine.**
     * Click Create Instance.
     * These should be your settings:
     * Region: us-central1 (Iowa)
@@ -32,38 +32,39 @@ This guide is for installing and configuring Apache Beam and Dataflow.
     * Service account: use default
     * Click Create. 
     * Once the green checkmark shows up, start the instance by clicking the "SSH" button and selecting Open in 
-browser window.  
+browser window. This is the VM you will use for all of your Beam and Dataflow development.  
 
 
-**5. From your SSH session, 
-   * Upload `sa-dataflow.json` to your home directory on the VM
-   * In your home directory, create a new file named .bash_profile with these 4 lines (Note: Please make sure there are no whitespaces before and after the '=' character):<br/>
+**5. From your SSH session, upload `sa-dataflow.json` to your home directory on the VM.**
+
+
+**6. In your home directory, create a new file named .bash_profile with these 4 lines:**
      PS1="$ "<br/>
      `PROJECT_ID="<project id>"`<br/>
      `BUCKET="gs://<bucket name>"`<br/>
-      `GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
+     `GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
    * Save and close the file<br/>
    * Run: `source .bash_profile` on the shell<br/>
 
-   Note:<br/>
+   (Note: There are no whitespaces before and after the '=' character):<br/>
    `<project id>` = Your GCP project ID (Remove the entire clause along with square brackets)<br/>
    `<bucket name>` = Your bucket name (Remove the entire clause along with square brackets)<br/>
    `<home directory>` = Your home directory, which can be found out by running `pwd` when you open the VM.
 
 
-**6. Update the OS, install git, pip, and the Beam and Dataflow libraries**
+**7. Update the OS, install git, pip, and the Beam and Dataflow libraries**
    * Run: 
    `sudo apt-get update`
    `sudo apt install git`
    `sudo apt install python-pip`
    `pip install --user google-cloud-dataflow`
 
-**7. Test your Apache Beam setup by running the Wordcount example in local mode using the Direct Runner**
+**8. Test your Apache Beam setup by running the Wordcount example in local mode using the Direct Runner**
    * `python -m apache_beam.examples.wordcount --output wordcount.out`
    * If you see any errors in stdout, stop and debug. 
    * Open `wordcount.out-00000-of-00001` and examine the output
 
-**8. Test your Dataflow setup by running the Wordcount example in distributed mode using the Dataflow Runner**: Please do not replace $PROJECT_ID & $BUCKET with the names of your project ID and bucket name. $PROJECT_ID & $BUCKET are environment variables that will automatically be populated from your .bash_profile after you run `source .bash_profile`. If you get an error after running the following command stating that $PROJECT_ID and $BUCKET could not be recognized, then it is either because the spaces before and after the '=' character or you did not run `source .bash_profile`. <br/>
+**9. Test your Dataflow setup by running the Wordcount example in distributed mode using the Dataflow Runner**: Please do not replace $PROJECT_ID & $BUCKET with the names of your project ID and bucket name. $PROJECT_ID & $BUCKET are environment variables that will automatically be populated from your .bash_profile after you run `source .bash_profile`. If you get an error after running the following command stating that $PROJECT_ID and $BUCKET could not be recognized, then it is either because the spaces before and after the '=' character or you did not run `source .bash_profile`. <br/>
     `python -m apache_beam.examples.wordcount \`<br/>
      `--project $PROJECT_ID \`<br/>
      `--runner DataflowRunner \`<br/>
