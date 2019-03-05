@@ -31,15 +31,15 @@ This guide is for installing and configuring Apache Beam and Dataflow.
     * Boot Disk: `Debian GNU/Linux 9 (stretch)`<br/>
     * Service account: use defaults<br/>
     * Click Create. <br/>
-    * Once the green checkmark shows up, start the instance by clicking the "SSH" button and selecting Open in 
+    Once the green checkmark shows up, start the instance by clicking the "SSH" button and selecting Open in 
 browser window. This is the VM you will use for all of your Beam and Dataflow development.  
 
 
 **5. From your SSH session, upload `sa-dataflow.json` to your home directory on the VM.**
 
 
-**6. In your home directory, create a new file named .bash_profile with these 4 lines:**
-     PS1="$ "<br/>
+**6. In your home directory, create a new file named .bash_profile with these 4 lines:**<br/>
+     `PS1="$ "`<br/>
      `PROJECT_ID="<project id>"`<br/>
      `BUCKET="gs://<bucket name>"`<br/>
      `GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
@@ -53,7 +53,7 @@ browser window. This is the VM you will use for all of your Beam and Dataflow de
 
 
 **7. Update the OS, install git, pip, and the Beam and Dataflow libraries**
-   * Run: 
+   * Run these commands:<br/>
    `sudo apt-get update`<br/>
    `sudo apt install git`<br/>
    `sudo apt install python-pip`<br/>
