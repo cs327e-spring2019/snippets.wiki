@@ -24,13 +24,13 @@ This guide is for installing and configuring Apache Beam and Dataflow.
    - the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
 
 **4. Click on the GCP navigation menu on the left, and select Compute Engine.**
-    * Click Create Instance.
-    * These should be your settings:
-    * Region: us-central1 (Iowa)
-    * Machine type: use default
-    * Boot Disk: Debian GNU/Linux 9 (stretch)
-    * Service account: use default
-    * Click Create. 
+    * Click `Create Instance`.<br/>
+    * These should be your settings:<br/>
+    * Region: `us-central1 (Iowa)`<br/>
+    * Machine type: use defaults<br/>
+    * Boot Disk: `Debian GNU/Linux 9 (stretch)`<br/>
+    * Service account: use defaults<br/>
+    * Click Create. <br/>
     * Once the green checkmark shows up, start the instance by clicking the "SSH" button and selecting Open in 
 browser window. This is the VM you will use for all of your Beam and Dataflow development.  
 
@@ -54,10 +54,10 @@ browser window. This is the VM you will use for all of your Beam and Dataflow de
 
 **7. Update the OS, install git, pip, and the Beam and Dataflow libraries**
    * Run: 
-   `sudo apt-get update`
-   `sudo apt install git`
-   `sudo apt install python-pip`
-   `pip install --user google-cloud-dataflow`
+   `sudo apt-get update`<br/>
+   `sudo apt install git`<br/>
+   `sudo apt install python-pip`<br/>
+   `pip install --user google-cloud-dataflow`<br/>
 
 **8. Test your Apache Beam setup by running the Wordcount example in local mode using the Direct Runner**
    * `python -m apache_beam.examples.wordcount --output wordcount.out`
