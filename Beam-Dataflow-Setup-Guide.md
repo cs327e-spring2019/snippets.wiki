@@ -23,7 +23,7 @@ This guide is for installing and configuring Apache Beam and Dataflow.
    name. <br/>
    - the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
 
-**4. Click on the GCP navigation menu on the left, and select Compute Engine.**
+**4. Click on the GCP navigation menu on the left, and select Compute Engine.**<br/>
     Click `Create Instance`.<br/>
     These should be your settings:<br/>
     * Region: `us-central1 (Iowa)`<br/>
