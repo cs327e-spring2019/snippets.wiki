@@ -1,4 +1,4 @@
-This guide is for installing and configuring Apache Beam and Dataflow. 
+This guide takes you through the steps of creating a dev environment for Apache Beam and Dataflow. 
 
 **1. Enable the Dataflow API** 
    * GCP Console -> Navigation Menu -> APIs & Services -> Add APIs and Services -> enter Dataflow in the search bar -> click Enable
