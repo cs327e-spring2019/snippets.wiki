@@ -1,6 +1,6 @@
 For the purposes of this class, you are going to work on a primary dataset (**dataset1**) and other secondary datasets (**dataset2, dataset3, etc**).
 
-**dataset1** must be chosen with the following criteria:
+Primary dataset (**dataset1**) must be chosen with the following criteria:
 1. The dataset must contain multiple related files. For example, if you choose to analyse a company then the files in the dataset could be about the company's tax returns, financial documents, stock price, product recalls, sales, etc. Try to keep your dataset diverse. The dataset must contain at least 3 files.
 2. On average, each file in the dataset must contain 10000< rows. 
 3. On average, each file in the dataset must contain 5< attributes.
@@ -12,7 +12,7 @@ For the purposes of this class, you are going to work on a primary dataset (**da
 9. Please make sure that all data in the primary dataset is from the same or overlapping time periods.
 10. **MOST IMPORTANT: Choose a dataset that you would like working with. This would make things much more smooth and easy for you!**
 
-Secondary datasets must meet the following criteria:
+Secondary datasets (**dataset2, dataset3, etc**) must meet the following criteria:
 1. The files in the dataset must contain data that could be joined with the data in dataset1 to form meaningful insights.
 2. The secondary datasets must contain attribute(s) on which a join can be performed with dataset1. For example: If I wish to join Company A's stock price data along with the stock prices of its competitors, I would use date as the join key. Do not worry if the join key is not in the same format. Dataflow would be used to standardize the data.
 3. The secondary dataset may have files with the same attributes but the data contained in each file should be significantly different. For example, the secondary dataset in our running example may contain the stock price data of one rival company over different years or stock price data of multiple competitor companies over the same time period.
