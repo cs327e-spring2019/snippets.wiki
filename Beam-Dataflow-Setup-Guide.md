@@ -38,13 +38,13 @@ browser window. This is the VM you will use for all of your Beam and Dataflow de
 **5. From your SSH session, upload `sa-dataflow.json` to your home directory on the VM.**
 
 
-**6. In your home directory, create a new file named .bash_profile with these 4 lines:**<br/>
-     `PS1="$ "`<br/>
-     `PROJECT_ID="<project id>"`<br/>
-     `BUCKET="gs://<bucket name>"`<br/>
-     `GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
+**6. In your home directory, open the .profile file and add these 4 lines to the bottom of the file:**<br/>
+     `export PS1="$ "`<br/>
+     `export PROJECT_ID="<project id>"`<br/>
+     `export BUCKET="gs://<bucket name>"`<br/>
+     `export GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
    * Save and close the file<br/>
-   * Run: `source .bash_profile` on the shell<br/>
+   * Run: `source .profile` on the shell<br/>
 
    (Note: There are no whitespaces before and after the '=' character):<br/>
    `<project id>` = Your GCP project ID (Remove the entire clause along with square brackets)<br/>
