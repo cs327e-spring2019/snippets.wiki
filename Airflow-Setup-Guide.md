@@ -18,15 +18,15 @@ This guide takes you through the steps of creating a dev environment for Apache 
   * `airflow scheduler`
   * `mkdir $AIRFLOW_HOME/dags`
 
-**5. Test the Airflow installation by running: **<br/>
+**5. Test the Airflow installation by running:**<br/>
   * `airflow list_dags`
   * You should see a list of dags in the output, including a few example dags. 
   * If you get an error, or the airflow command hangs, you need to stop and fix your installation. 
 
-**6. Set up and test connectivity to BQ: **<br/>
+**6. Set up and test connectivity to BQ:**<br/>
   * `gcloud auth activate-service-account --key-file=sa-dataflow.json`
   * `bq query --use_legacy_sql=false "select * from college.Class"`
 
-**7. You are done! Now you can start developing some airflow code. **<br/> 
+**7. You are done! Now you can start developing some airflow code.**<br/> 
 
 **VERY IMPORTANT, PLEASE READ:** BE SURE to stop your Compute Engine instance when you're done with it!! If you leave it running, it will eat up the credits given to you from the beginning of the year, and you will have issues using GCP later on!
