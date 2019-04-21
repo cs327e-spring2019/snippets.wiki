@@ -42,7 +42,7 @@ browser window. This is the VM you will use for all of your Beam and Dataflow de
      `export PS1="$ "`<br/>
      `export PROJECT_ID="<project id>"`<br/>
      `export BUCKET="gs://<bucket name>"`<br/>
-     `export GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
+     `export GOOGLE_APPLICATION_CREDENTIALS="~/sa-dataflow.json"`<br/>
    * Save and close the file<br/>
    * Run: `source .profile` on the shell<br/>
 
