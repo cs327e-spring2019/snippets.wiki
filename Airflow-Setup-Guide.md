@@ -21,11 +21,13 @@ This guide takes you through the steps of creating a dev environment for Apache 
 **5. Test the Airflow installation by running:**<br/>
   * `airflow list_dags`
   * You should see a list of dags in the output, including a few example dags. 
-  * If you get an error, or the airflow command hangs, you need to stop and fix your installation. 
+  * If you get an error, or the airflow command hangs, stop and fix your installation. 
 
-**6. Set up and test connectivity to BQ:**<br/>
+**6. Authenticate and test connectivity to BQ:**<br/>
   * `gcloud auth activate-service-account --key-file=sa-dataflow.json`
+  *  Verify that your service account is active by running: `gcloud auth list`
   * `bq query --use_legacy_sql=false "select * from college.Class"`
+  *  You should see the output from the query if your setup is complete. Otherwise, stop and debug the problem until you are able to run a sample query through the bq shell. 
 
 **7. You are done! Now you can start developing some airflow code.**<br/> 
 
