@@ -16,7 +16,9 @@ This guide takes you through the steps of creating a dev environment for Apache 
   * `pip install --user apache-airflow[gcp_api]`
   * `pip install --user dill==0.2a1`
   * `airflow initdb`
-  * `airflow scheduler`. You should see a few lines of output starting with "INFO - Starting the scheduler" and ending with "ERROR - Cannot use more than 1 thread when using sqlite. Setting parallelism to 1". 
+  * `airflow scheduler`. You should see a few lines of output starting with: <br/>
+"INFO - Starting the scheduler" and ending with: <br/>
+"ERROR - Cannot use more than 1 thread when using sqlite. Setting parallelism to 1". <br/>
   *  Control-C to stop the scheduler once initialized. 
   * `mkdir $AIRFLOW_HOME/dags`
 
