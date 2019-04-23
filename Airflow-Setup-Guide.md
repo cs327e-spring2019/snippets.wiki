@@ -14,7 +14,6 @@ This guide takes you through the steps of creating a dev environment for Apache 
 **4. Install and configure Airflow by running the following commands in sequence:**<br/>
   * `export SLUGIFY_USES_TEXT_UNIDECODE=yes`
   * `pip install --user apache-airflow[gcp_api]`
-  * `pip install --user dill==0.2a1`
   * `airflow initdb`
   * `airflow scheduler`. You should see a few lines of output starting with: <br/>
 "INFO - Starting the scheduler" and ending with: <br/>
@@ -36,3 +35,8 @@ This guide takes you through the steps of creating a dev environment for Apache 
 **7. You are done! Now you can start developing some airflow code.**<br/> 
 
 **VERY IMPORTANT, PLEASE READ:** BE SURE to stop your Compute Engine instance when you're done with it!! If you leave it running, it will eat up the credits given to you from the beginning of the year, and you will have issues using GCP later on!
+
+**Troubleshooting:**<br/>
+ * If you get the following error when running `airflow initdb`:<br/>
+   `from dill import objects ImportError: cannot import name objects`
+ * Run `pip install --user dill==0.2a1` to update this library
