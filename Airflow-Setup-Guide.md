@@ -16,13 +16,14 @@ This guide takes you through the steps of creating a dev environment for Apache 
   * `pip install --user apache-airflow[gcp_api]`
   * `pip install --user dill==0.2a1`
   * `airflow initdb`
-  * `airflow scheduler`
+  * `airflow scheduler`. You should see a few lines of output starting with "INFO - Starting the scheduler" and ending with "ERROR - Cannot use more than 1 thread when using sqlite. Setting parallelism to 1". 
+  *  Control-C to stop the scheduler once initialized. 
   * `mkdir $AIRFLOW_HOME/dags`
 
 **5. Test the Airflow installation by running:**<br/>
   * `airflow list_dags`
   * You should see a list of dags in the output, including a few example dags. 
-  * If you get an error, or the airflow command hangs, stop and fix your installation. 
+  * If you get an error, or the airflow command hangs, stop and fix your installation before proceeding. 
 
 **6. Authenticate and test connectivity to BQ:**<br/>
   * `gcloud auth activate-service-account --key-file=sa-dataflow.json`
