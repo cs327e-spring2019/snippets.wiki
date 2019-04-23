@@ -14,6 +14,7 @@ This guide takes you through the steps of creating a dev environment for Apache 
 **4. Install and configure Airflow by running the following commands in sequence:**<br/>
   * `export SLUGIFY_USES_TEXT_UNIDECODE=yes`
   * `pip install --user apache-airflow[gcp_api]`
+  * `pip install --user dill==0.2a1`
   * `airflow initdb`
   * `airflow scheduler`
   * `mkdir $AIRFLOW_HOME/dags`
