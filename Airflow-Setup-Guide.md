@@ -35,8 +35,9 @@ This guide takes you through the steps of creating a dev environment for Apache 
 **7. You are done! Now you can start developing some airflow code.**<br/> 
 
 **VERY IMPORTANT, PLEASE READ:** BE SURE to stop your Compute Engine instance when you're done with it!! If you leave it running, it will eat up the credits given to you from the beginning of the year, and you will have issues using GCP later on!
-
+<br/>
+<br/>
 **Troubleshooting:**<br/>
  * If you get the following error when running `airflow initdb`:<br/>
    `from dill import objects ImportError: cannot import name objects`
- * Run `pip install --user dill==0.2a1` to update this library
+ * Run `pip install --user dill==0.2a1` to update the dill package
