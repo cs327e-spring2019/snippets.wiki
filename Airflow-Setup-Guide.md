@@ -10,6 +10,7 @@ This guide takes you through the steps of creating a dev environment for Apache 
    
 **3. Source your `.profile` file as follows:**<br/>
    * `. .profile`
+   * verify that the new environment variables are set by running `env`
  
 **4. Install and configure Airflow by running the following commands in sequence:**<br/>
   * `export SLUGIFY_USES_TEXT_UNIDECODE=yes`
