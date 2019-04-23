@@ -39,5 +39,5 @@ This guide takes you through the steps of creating a dev environment for Apache 
 <br/>
 **Troubleshooting:**<br/>
  * If you get the following error when running `airflow initdb`:<br/>
-   `from dill import objects ImportError: cannot import name objects`
- * Run `pip install --user dill==0.2a1` to update the dill package
+   `from dill import objects ImportError: cannot import name objects`, run `pip install --user dill==0.2a1` to 
+    update the dill package
