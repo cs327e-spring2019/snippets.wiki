@@ -15,7 +15,7 @@ This guide takes you through the steps of creating a dev environment for Apache 
 **4. Install and configure Airflow by running the following commands in sequence:**<br/>
   * `export SLUGIFY_USES_TEXT_UNIDECODE=yes`
   * `pip install --user apache-airflow[gcp_api]`
-  * `airflow initdb`
+  * `airflow initdb`. If you run into a dill import error, see troubleshooting section below. <br/>
   * `airflow scheduler`. You should see a few lines of output starting with: <br/>
 "INFO - Starting the scheduler" and ending with: <br/>
 "ERROR - Cannot use more than 1 thread when using sqlite. Setting parallelism to 1". <br/>
@@ -40,5 +40,5 @@ This guide takes you through the steps of creating a dev environment for Apache 
 <br/>
 **Troubleshooting:**<br/>
  * If you get the following error when running `airflow initdb`:<br/>
-   `from dill import objects ImportError: cannot import name objects`, run `pip install --user dill==0.2a1` to 
-    update the dill package
+   `from dill import objects ImportError: cannot import name objects`, <br/> 
+    run `pip install --user dill==0.2a1` to update the dill package. 
