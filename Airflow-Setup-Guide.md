@@ -1,6 +1,8 @@
 This guide takes you through the steps of creating a dev environment for Apache Airflow. 
 
-**1. Connect to your compute engine instance.**<br/> 
+**0. From the nav menu, open the Compute Engine page and click on your Compute Engine instance. Click on the Edit button at the top and change the machine type to **n1-standard-4 (4 vCPUs, 15 GB memory)**. Save the change and start your Compute Engine instance. 
+
+**1. Connect to your Compute Engine instance over SSH.**<br/> 
 
 **2. Add the three environment variables to the bottom of your `.profile` file:**<br/>
    * `export AIRFLOW_HOME=~/.local/bin` 
