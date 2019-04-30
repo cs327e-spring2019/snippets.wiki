@@ -1,6 +1,6 @@
 This guide takes you through the steps of creating a dev environment for Apache Airflow. 
 
-**0. Upgrade your Compute Engine instance to **n1-standard-4 (4 vCPUs, 15 GB memory):****<br/>
+**0. Upgrade your Compute Engine instance to n1-standard-4 (4 vCPUs, 15 GB memory):**<br/>
   * From the nav menu, open the Compute Engine page and click on your Compute Engine instance. 
   * Click on the Edit button at the top and change the machine type to n1-standard-4 (4 vCPUs, 15 GB memory). 
   * Save the change and start your Compute Engine instance. 
