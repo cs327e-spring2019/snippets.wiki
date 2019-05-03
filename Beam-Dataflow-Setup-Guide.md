@@ -64,7 +64,7 @@ browser window. This is the VM you will use for all of your Beam and Dataflow de
    * If you see any errors in stdout, stop and debug. 
    * Open `wordcount.out-00000-of-00001` and examine the output
 
-**9. Test your Dataflow setup by running the Wordcount example in distributed mode using the Dataflow Runner**: Please do not replace $PROJECT_ID & $BUCKET with the names of your project ID and bucket name. $PROJECT_ID & $BUCKET are environment variables that will automatically be populated from your .bash_profile after you run `source .bash_profile`. If you get an error after running the following command stating that $PROJECT_ID and $BUCKET could not be recognized, then it is either because the spaces before and after the '=' character or you did not run `source .bash_profile`. <br/>
+**9. Test your Dataflow setup by running the Wordcount example in distributed mode using the Dataflow Runner**: Please do not replace $PROJECT_ID & $BUCKET with the names of your project ID and bucket name. $PROJECT_ID & $BUCKET are environment variables that will automatically be populated from your .profile after you run `source .profile`. If you get an error after running the following command stating that $PROJECT_ID and $BUCKET could not be recognized, then it is either because the spaces before and after the '=' character or you did not run `source .profile`. <br/>
     `python -m apache_beam.examples.wordcount \`<br/>
      `--project $PROJECT_ID \`<br/>
      `--runner DataflowRunner \`<br/>
