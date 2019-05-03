@@ -30,7 +30,7 @@ This guide takes you through the steps of creating a dev environment for Apache 
 
 **5. Test the Airflow installation by running:**<br/>
   * `airflow list_dags`
-  * You should see a list of dags in the output, including a few example dags. 
+  * You should see a see a few example dags in the output. 
   * If you get an error, or the airflow command hangs, stop and fix your installation before proceeding. 
 
 **6. Authenticate and test connectivity to BQ:**<br/>
