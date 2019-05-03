@@ -25,7 +25,7 @@ This guide takes you through the steps of creating a dev environment for Apache 
   * `airflow scheduler`. You should see a few lines of output starting with: <br/>
 "INFO - Starting the scheduler" and ending with: <br/>
 "ERROR - Cannot use more than 1 thread when using sqlite. Setting parallelism to 1". <br/>
-  *  Control-C to stop the scheduler once initialized. 
+  *  Control-C to kill the scheduler once initialized. 
   * `mkdir $AIRFLOW_HOME/dags`
 
 **5. Test the Airflow installation by running:**<br/>
