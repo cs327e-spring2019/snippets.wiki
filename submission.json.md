@@ -1,4 +1,4 @@
-1. Find your latest commit ID, navigate to the main page of your repository and and look for the display bar that specifies the number of commits, branches, releases and contributors. Then click on the part that specifies the number of commits.
+1. Navigate to the main page of your GitHub repository and and look for the display bar that specifies the number of commits, branches, releases and contributors. Then click on the part that specifies the number of commits.
 
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/num_commits.PNG)
 
