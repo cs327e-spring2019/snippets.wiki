@@ -26,16 +26,18 @@ I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]*
 ![](https://github.com/cs327e-spring2019/snippets/blob/master/Screenhots/Add_README.PNG)
 
 2. Once the text editor has opened, you can edit the README to enter your team information as follows:\
-&nbsp;&nbsp;`[INSERT TEAM NAME]`\
-&nbsp;&nbsp;`[INSERT PARTNER ONE'S NAME]`\
-&nbsp;&nbsp;`[INSERT PARTNER ONE'S EMAIL]`\
-&nbsp;&nbsp;`[INSERT PARTNER TWO'S NAME]`\
-&nbsp;&nbsp;`[INSERT PARTNER TWO'S EMAIL]`\
+&nbsp;&nbsp;`[INSERT PARTNER A'S NAME]`\
+&nbsp;&nbsp;`[INSERT PARTNER A'S EID]`\
+&nbsp;&nbsp;`[INSERT PARTNER A'S EMAIL]`\
+&nbsp;&nbsp;`[INSERT PARTNER B'S NAME]`\
+&nbsp;&nbsp;`[INSERT PARTNER B'S EID]`\
+&nbsp;&nbsp;`[INSERT PARTNER B'S EMAIL]`\
 For example:\
-&nbsp;&nbsp;`Alpha1`\
 &nbsp;&nbsp;`William Chia`\
+&nbsp;&nbsp;`chiawilliam`\
 &nbsp;&nbsp;`william.chia@utexas.edu`\
 &nbsp;&nbsp;`Prithvi Chowhan`\
+&nbsp;&nbsp;`chowdanp`\
 &nbsp;&nbsp;`chowhan@utexas.edu`\
 **Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your details.**
 **To insert a line break, use `\` at the end of the line. Markdown does not automatically recognize line breaks through the **Enter** & **Return** keys.** 
