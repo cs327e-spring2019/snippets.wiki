@@ -15,8 +15,8 @@ Primary dataset (**dataset1**) must be chosen with the following criteria:
 
 ## Secondary Dataset(s)
 Secondary datasets (**dataset2, dataset3, etc**) must meet the following criteria:
-1. The files in the dataset must contain data that could be joined with the data in dataset1 to form meaningful insights.
-2. The secondary datasets must contain attribute(s) on which a join can be performed with dataset1. For example: If I wish to join Company A's stock price data along with the stock prices of its competitors, I would use date as the join column. Do not worry if the join column is not in the same format. Beam/Dataflow would be used to standardize the data.
+1. The files in the dataset must contain data that can be joined with the data in dataset1 to form meaningful insights.
+2. The secondary datasets must contain attribute(s) on which a join can be performed with dataset1. For example: If you wish to join Company A's stock price data along with the stock prices of its competitors, you would use date as the join column. Do not worry if the join column is not in the same format. Beam/Dataflow will be used to standardize the data.
 3. The secondary dataset may have files with the same attributes but the data contained in each file should be significantly different. For example, the secondary dataset in our running example may contain the stock price data of one rival company over different years or stock price data of multiple competitor companies over the same time period.
 4. The data contained in the secondary dataset must be within the same time period as that of the primary dataset.
 5. As a rule of thumb, each file in the dataset must contain at least 5000 rows.
