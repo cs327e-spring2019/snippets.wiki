@@ -15,14 +15,14 @@ Primary dataset (**dataset1**) must be chosen with the following criteria:
 
 ## Secondary Dataset(s)
 Secondary datasets (**dataset2, dataset3, etc**) must meet the following criteria:
-1. The files in the dataset must contain data that can be joined with the data in dataset1 to form meaningful insights.
-2. The secondary datasets must contain attribute(s) on which a join can be performed with dataset1. For example: If you wish to join Company A's stock price data along with the stock prices of its competitors, you would use date as the join column. Do not worry if the join column is not in the same format. Beam/Dataflow will be used to standardize the data.
-3. The secondary dataset may have files with the same attributes but the data contained in each file should be significantly different. For example, the secondary dataset in our running example may contain the stock price data of one rival company over different years or stock price data of multiple competitor companies over the same time period.
+1. The files in the secondary dataset must contain data that can be combined with the data in dataset1 to form meaningful insights. In this case, combined == joined or unioned or subqueried with the primary dataset. 
+2. Do not worry if the join columns are not in the same format. Beam will be used to standardize the data so that it can be combined.
+3. The secondary dataset may have files with the same attributes but the data contained in each file should be significantly different. For example, the secondary dataset may contain the stock price data of one rival company over different years or stock price data of multiple competitor companies over the same time period.
 4. The data contained in the secondary dataset must be within the same time period as that of the primary dataset.
-5. As a rule of thumb, each file in the dataset must contain at least 5000 rows.
-6. As a rule of thumb, each file in the dataset must contain at least 5 attributes.
+5. As a rule of thumb, each file in the secondary dataset should have at least 5000 rows. An instructor may choose to override this requirement if you have a very compelling smaller dataset. 
+6. As a rule of thumb, each file in the dataset should have contain at least 5 attributes. An instructor may choose to override this requirement if you have a very compelling smaller dataset. 
 
-## Examples of good datasets:
+## Datasets examples:
 1. Drugs, Adverse Effects and Recalls dataset: 
 * FDA Adverse Effects 2016: https://public.enigma.com/datasets/curated-fda-adverse-events-2016/d6bad17f-ee0b-4f3d-9fa0-bb85cd7e68c0
 * Drug Indications Database (DID): https://data.world/basilhayek/drug-indications-database
