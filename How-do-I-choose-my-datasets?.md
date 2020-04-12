@@ -15,12 +15,12 @@ Primary dataset (**dataset1**) must be chosen with the following criteria:
 
 ## Secondary Dataset(s)
 Secondary datasets (**dataset2, dataset3, etc**) must meet the following criteria:
-1. The files in the secondary dataset must contain data that can be combined with the data in dataset1 to form meaningful insights. In this case, combined == joined or unioned or subqueried with the primary dataset. 
-2. Do not worry if the join columns are not in the same format. Beam will be used to standardize the data so that it can be combined.
+1. The files in the secondary dataset must contain data that can be combined with the data in dataset1 to form meaningful insights. In this case, combined == joined or unioned or filtered with the primary dataset. 
+2. Do not worry if the join columns are not in the same format. Beam will be used to standardize the data so that it can be joined. 
 3. The secondary dataset may have files with the same attributes but the data contained in each file should be significantly different. For example, the secondary dataset may contain the stock price data of one rival company over different years or stock price data of multiple competitor companies over the same time period.
 4. The data contained in the secondary dataset must be within the same time period as that of the primary dataset.
-5. As a rule of thumb, each file in the secondary dataset should have at least 5000 rows. An instructor may choose to override this requirement if you have a very compelling smaller dataset. 
-6. As a rule of thumb, each file in the dataset should have contain at least 5 attributes. An instructor may choose to override this requirement if you have a very compelling smaller dataset. 
+5. As a rule of thumb, each file in the secondary dataset should have at least 2000 rows. An instructor may choose to override this requirement if you have a very compelling dataset that has fewer rows. 
+6. As a rule of thumb, each file in the dataset should have contain at least 5 attributes. An instructor may choose to override this requirement if you have a very compelling dataset with fewer attributes. 
 
 ## Datasets examples:
 1. Drugs, Adverse Effects and Recalls dataset: 
