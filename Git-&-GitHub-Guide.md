@@ -1,8 +1,9 @@
-Please make sure you have git installed on your MAC or PC before using this guide. Git can be downloaded from [here](https://git-scm.com/downloads).
+Please make sure you have git installed on your Mac or PC before using this guide. Git can be downloaded from [here](https://git-scm.com/downloads).
 
-**Important: In this class, the use of `[...]` in the guides or milestones means that it is a user input. This means that you will need to replace `[...]` with the appropriate information mentioned in the bracket. While replacing the `[...]`, please do not use the brackets. \
+Important: In this class, the use of `[...]` in the guides or milestones means that it is a user input. This means that you will need to replace `[...]` with the appropriate information mentioned in the bracket. While replacing the `[...]`, please do not use the brackets. 
+
 For example: \
-I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]**.**
+I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]**.
 
 ## Cloning a GitHub Repository
 1. To clone a repository from GitHub, navigate to the main page of the repository on GitHub and click on **Clone or download**.
@@ -16,7 +17,7 @@ I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]*
 3. Next, open Git Bash on Windows or Terminal on Mac.
 4. Navigate to the location you want to clone the repository.
 - To list the files in the current directly, type `ls` and press **Enter**.
-- To change the current directory, type `cd` followed by the location of desired directory. For example, if the current directory has a folder named **CS372E** and **CS327E** in turn contains the folder **Assignment_1**, then the command would be `cd CS327E\Assignment_1` on Windows and `cd CS327E/Assignment_1` on MAC.
+- To change the current directory, type `cd` followed by the location of desired directory. For example, if the current directory has a folder named **data** and **data** in turn contains the folder **assignment**, then the command would be `cd data\assignment` on Windows and `cd data/assignment` on MAC.
 5. Once you have navigated to the desired location, enter the following command by replacing `[INSERT CLONE LINK HERE]` with the link you copied for your repository and press **Enter**:
 `git clone [INSERT CLONE LINK HERE]`
 
@@ -33,8 +34,9 @@ I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]*
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`William Chia, chiawilliam, william.chia@utexas.edu`\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Prithvi Chowhan, chowdanp, chowhan@utexas.edu`
 
-**Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your details.**
-**To insert a line break, use `\` at the end of the line. Markdown does not automatically recognize line breaks through the **Enter** & **Return** keys.** 
+Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your details.
+
+To insert a line break, use `\` at the end of the line. Markdown does not automatically recognize line breaks through the **Enter** & **Return** keys.
 
 3. Once you have input all your details, click on **Commit New File** at the bottom of the page.
 
@@ -48,7 +50,7 @@ I will replace [Your Name] with **Prithvi Chowhan** and not **[Prithvi Chowhan]*
 
 ## Resolving Merge Conflicts
 You can find out what a merge conflict is [here](https://imagej.net/Git_Conflicts).
-**It is always advised in this class to use `git pull` before pushing your changes to you remote repository on GitHub so that your local repository is up to date with the remote one. This will greatly reduce the chances of a merge conflict**.
+**It is advisable to use `git pull` before pushing your changes to you remote repository on GitHub so that your local repository is up to date with the remote one. This will greatly reduce the chances of a merge conflict**.
 1. To find the files that have a merge conflict, navigate to you repository on the command line and type `git status`. This  will list out the current status of the local repository by comparing it with the remote one. The section name `both modified:` will list the files that have a merge conflict.
 2. Open the files that have a merge conflict in your desired editor and look for the `<<<<<<<`, `=======` & `>>>>>>>`. The text between these indicators will highlight the merge conflicts.
 3. The text between `<<<<<<<` & `=======` will highlight your changes and the text between `=======` & `>>>>>>>` will highlight the changes made by somebody else.
